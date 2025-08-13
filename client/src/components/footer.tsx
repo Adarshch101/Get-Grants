@@ -72,6 +72,13 @@ export function Footer() {
                   Contact
                 </button>
               </li>
+              <li>
+                <button
+                  className="text-gray-300 hover:text-white transition-colors"
+                >
+                  Apply for AWS
+                </button>
+              </li>
             </ul>
           </div>
           <div>

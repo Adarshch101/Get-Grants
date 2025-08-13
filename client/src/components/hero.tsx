@@ -39,16 +39,12 @@ export function Hero() {
             <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">
               Discover
               <br />
-              Government <span className="text-primary-blue">Grants</span>
+              & Apply for Startup <span className="text-primary-blue">Grants</span>
               <br />
-              <span className="text-primary-blue">& Funding</span> for
-              <br />
-              Indian Startups
+              <span className="text-primary-blue">& Incubator Programs</span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-              Navigate through different stages and sectors to find the perfect
-              funding opportunity. Access ₹77,000+ Cr in non-dilutive government
-              capital for your startup.
+              India’s go-to platform for early-stage funding and acceleration.”
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -57,25 +53,30 @@ export function Hero() {
                 className="bg-primary-blue hover:bg-accent-blue text-white px-6 py-3 font-medium"
               >
                 <Search className="mr-2 h-4 w-4" />
-                Explore Grants
+                Explore Free Grants
               </Button>
 
               <Button
                 onClick={() => navigate("/apply")}
                 className="bg-primary-blue text-white hover:bg-blue-600 px-6 py-3 font-medium"
               >
-               Ask a Specialist 
+                Apply with Support
+              </Button>
+              <Button
+                onClick={() => navigate("/apply")}
+                className="bg-primary-blue text-white hover:bg-blue-600 px-6 py-3 font-medium"
+              >
+                List your Program
               </Button>
             </div>
 
             <div className="mt-8 flex items-center space-x-6 text-sm text-gray-500">
               <div className="flex items-center">
-                <CheckCircle className="h-4 w-4 text-green-500 mr-2" />
-                500+ Verified Grants
-              </div>
-              <div className="flex items-center">
-                <MapPin className="h-4 w-4 text-primary-blue mr-2" />
-                All Indian States Covered
+                <div className=" flex h-30 w-40 text-green-500 mr-2">
+                  <img src="https://th.bing.com/th/id/OIP.KstYlgDovoBE-hA8n159iwHaEW?w=302&h=180&c=7&r=0&o=7&dpr=1.2&pid=1.7&rm=3"/>
+                  <img src="https://th.bing.com/th/id/OIP.17INAdqBpLMQJGTASnOM6gHaCg?w=333&h=118&c=7&r=0&o=5&dpr=1.2&pid=1.7"/>
+                  <img src="https://th.bing.com/th/id/OIP.EDB_pIflIB1iBLdAv4qepgAAAA?w=233&h=94&c=7&r=0&o=7&dpr=1.2&pid=1.7&rm=3"/>
+                </div>
               </div>
             </div>
           </div>

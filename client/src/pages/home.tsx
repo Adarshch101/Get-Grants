@@ -12,6 +12,9 @@ import { useNavigate } from "react-router-dom";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { CheckCircle } from "lucide-react";
 import ApplyIncubatorForm from "@/components/ApplyIncubatorForm";
+import Founders from "@/components/Founders";
+import PremiumSupport from "@/components/PremiumSupport";
+import IncubatorArea from "@/components/IncubatorsArea";
 
 export default function Home() {
   const scrollToSection = (sectionId: string) => {
@@ -25,8 +28,11 @@ export default function Home() {
     <div className="min-h-screen bg-white">
      
       <Hero />
-      <Features />
+      <Founders/>
+      {/* <Features /> */}
       <GrantCategories />
+      <PremiumSupport/>
+      <IncubatorArea/>
       <BlogSection />
 
       {/* About Section */}

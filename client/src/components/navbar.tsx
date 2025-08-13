@@ -98,13 +98,13 @@ export function Navbar() {
             onClick={handleAdminClick}
             className="hidden lg:block bg-primary-blue hover:bg-accent-blue text-sm"
           >
-            Admin
+            Login
           </Button>
           <Button
             onClick={handleIncubatorClick}
             className="hidden lg:block bg-green-600 hover:bg-green-700 text-sm"
           >
-            Incubator Login
+            Signup
           </Button>
         </>
       );
@@ -199,14 +199,17 @@ export function Navbar() {
             <div className="hidden lg:block">
               <div className="ml-10 flex items-baseline space-x-6 xl:space-x-8">
                 <button onClick={() => scrollToSection("home")} className="text-primary-blue hover:text-accent-blue font-medium text-sm">Home</button>
-                <button onClick={() => scrollToSection("grants")} className="text-gray-600 hover:text-primary-blue font-medium text-sm">Grants</button>
-                <button onClick={() => scrollToSection("blog")} className="text-gray-600 hover:text-primary-blue font-medium text-sm">Blog</button>
+                <button onClick={() => scrollToSection("grants")} className="text-gray-600 hover:text-primary-blue font-medium text-sm">Explore Grants</button>
+                <button onClick = { () => scrollToSection("founders")} className="text-gray-600 hover:text-primary-blue font-medium text-sm">Founders Area</button>
+                <button onClick={() => scrollToSection("incubators")} className="text-gray-600 hover:text-primary-blue font-medium text-sm">Incubators Area</button>
+                <button onClick={() => scrollToSection("presupport")} className="text-gray-600 hover:text-primary-blue font-medium text-sm">Premium Support</button>
+                {/* <button onClick={() => scrollToSection("blog")} className="text-gray-600 hover:text-primary-blue font-medium text-sm">Blog</button>
                 <button onClick={() => scrollToSection("about")} className="text-gray-600 hover:text-primary-blue font-medium text-sm">About</button>
-                <button onClick={() => scrollToSection("contact")} className="text-gray-600 hover:text-primary-blue font-medium text-sm">Contact</button>
+                <button onClick={() => scrollToSection("contact")} className="text-gray-600 hover:text-primary-blue font-medium text-sm">Contact</button> */}
                 {/* Only show Apply As Incubator for non-admin users */}
-                {!isAdmin && (
+                {/* {!isAdmin && (
                   <button onClick={handleIncubatorClick} className="text-gray-600 hover:text-primary-blue font-medium text-sm">Apply As Incubator</button>
-                )}
+                )} */}
               </div>
             </div>
 
